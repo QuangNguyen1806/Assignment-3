@@ -19,7 +19,7 @@ Use a dedicated test wallet funded with Sepolia ETH for gas. Keep `.env` and you
 
 - Name: Quang Nguyen
 - NetID: qhn210
-- Demo video: pending (you record after deploy). Alchemy is configured in `.env`; fund the deployment wallet with Sepolia ETH, then run `npm run finish:pre-recording`.
+- Demo video: **pending** — record `npm run dev` flow in Chrome + MetaMask (deployment wallet on Sepolia). Add buy / advance / sell Etherscan links below after recording.
 
 ### Sepolia contracts
 

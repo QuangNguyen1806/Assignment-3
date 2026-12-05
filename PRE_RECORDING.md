@@ -13,8 +13,7 @@ Import this account into MetaMask (same wallet as `.env` — never commit or sho
 
 1. **Alchemy** — Done. Your new **Dev Tool** app’s Sepolia HTTPS URL is already in `.env` as `SEPOLIA_RPC_URL`.
 
-2. **Gas (only step left before deploy)** — In MetaMask on **Sepolia**, send **0.01 ETH** to `0x5e65B4108B7C17BAD93b823fe7d9AA0D2aC4B89d`.  
-   (Cursor’s browser has the [Alchemy faucet](https://www.alchemy.com/faucets/ethereum-sepolia) with that address filled; captcha + **Send** may work, but a transfer from your usual wallet is more reliable.)
+2. **Gas** — Done (Google Cloud [Sepolia faucet](https://cloud.google.com/application/web3/faucet/ethereum/sepolia) → deploy wallet). If you redeploy, fund again first.
 
 ## Run automation
 
