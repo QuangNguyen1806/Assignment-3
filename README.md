@@ -19,7 +19,7 @@ Use a dedicated test wallet funded with Sepolia ETH for gas. Keep `.env` and you
 
 - Name: Quang Nguyen
 - NetID: qhn210
-- Demo video: **pending** — record `npm run dev` flow in Chrome + MetaMask (deployment wallet on Sepolia). Add buy / advance / sell Etherscan links below after recording.
+- Demo video: [Google Drive recording](https://drive.google.com/file/d/1odJIpxW3-0FAhByCEznhzeBZNHNNAgLZ/view?usp=sharing)
 
 ### Sepolia contracts
 
@@ -35,13 +35,19 @@ Fill these in from `npm run deploy:sepolia`. The script prints the pool address 
 
 | Step | Transaction | Etherscan |
 | --- | --- | --- |
-| Buy 20 LAND | | https://sepolia.etherscan.io/tx/ |
-| Advance 5 years | | https://sepolia.etherscan.io/tx/ |
-| Sell 20 LAND | | https://sepolia.etherscan.io/tx/ |
+| Buy 20 LAND | `0x38f57cda8d6cdfb89b4440ac63ba467938f3f118da55c2409d4c2f5da13be248` | https://sepolia.etherscan.io/tx/0x38f57cda8d6cdfb89b4440ac63ba467938f3f118da55c2409d4c2f5da13be248 |
+| Advance 5 years | `0x9a334efcb865d9d95ddc9f47756b63cf8c5d6c2149cc099ea536d0467166f1b7` | https://sepolia.etherscan.io/tx/0x9a334efcb865d9d95ddc9f47756b63cf8c5d6c2149cc099ea536d0467166f1b7 |
+| Sell 20 LAND | `0x43e61566f03ae3011daa2eab7c26691d89c47ee9a24e63312e18315a05cb54a1` | https://sepolia.etherscan.io/tx/0x43e61566f03ae3011daa2eab7c26691d89c47ee9a24e63312e18315a05cb54a1 |
+
+Additional demo transactions (from recording): [initialize liquidity](https://sepolia.etherscan.io/tx/0x79936a70d96df3af9f744d1c447cc9e1c95e567e140c3c0bfd8c8fa98ca20370), [request mock USDC](https://sepolia.etherscan.io/tx/0xe8da54b49349467fd857e87d594c4e1230a4e9852a401d05b73a62a7d639ffae), [approve mock USDC](https://sepolia.etherscan.io/tx/0x80c9ff1c4a832910491353bf1cf1a5f445b3e3c16620af2418817cf26bc38d30), [approve LAND](https://sepolia.etherscan.io/tx/0x444bd318604c496a81a3f24b8d376354014fa57ed39f6e7720511e851b0b28f3).
 
 ### Tests
 
 `npm test` — 15 passing. The suite covers initial state, admin-only setup, one-time minting, mint rollback, USDC requests, Year 0 buys, the Year 5 price change, and sells, including the failure cases that must leave balances unchanged.
+
+### Balances observed in the demo
+
+Same as the assignment table (wallet / pool mock USDC and LAND): initialize 0/0 and 1000/100 → request 100/0 and 900/100 → buy 80/20 and 920/80 → advance 80/20 and 920/80 → sell 180/0 and 820/100.
 
 ### Balances observed by the tests
 
