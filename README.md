@@ -15,6 +15,46 @@ Read the **assignment instructions PDF** for the full requirements, setup detail
 
 Use a dedicated test wallet funded with Sepolia ETH for gas. Keep `.env` and your private keys out of Git and your recording.
 
+## Submission
+
+- Name: Quang Nguyen
+- NetID: qhn210
+- Demo video: not recorded yet. Deployment still needs an Alchemy Sepolia URL, a funded test wallet, and a MetaMask recording.
+
+### Sepolia contracts
+
+Fill these in from `npm run deploy:sepolia`. The script prints the pool address and writes `frontend/public/deployment.json`.
+
+| Contract | Address | Etherscan |
+| --- | --- | --- |
+| Mock USDC | | https://sepolia.etherscan.io/address/ |
+| LAND | | https://sepolia.etherscan.io/address/ |
+| LandPool | | https://sepolia.etherscan.io/address/ |
+
+### Demonstration transactions
+
+| Step | Transaction | Etherscan |
+| --- | --- | --- |
+| Buy 20 LAND | | https://sepolia.etherscan.io/tx/ |
+| Advance 5 years | | https://sepolia.etherscan.io/tx/ |
+| Sell 20 LAND | | https://sepolia.etherscan.io/tx/ |
+
+### Tests
+
+`npm test` — 15 passing. The suite covers initial state, admin-only setup, one-time minting, mint rollback, USDC requests, Year 0 buys, the Year 5 price change, and sells, including the failure cases that must leave balances unchanged.
+
+### Balances observed by the tests
+
+| Stage | Wallet USDC | Wallet LAND | Pool USDC | Pool LAND |
+| --- | ---: | ---: | ---: | ---: |
+| Initialize pool | 0 | 0 | 1,000 | 100 |
+| Request 100 USDC | 100 | 0 | 900 | 100 |
+| Buy 20 LAND | 80 | 20 | 920 | 80 |
+| Advance five years | 80 | 20 | 920 | 80 |
+| Sell 20 LAND | 180 | 0 | 820 | 100 |
+
+The 100 mock USDC paid for the sale already sat in the pool; the sale does not mint new tokens. Buying 20 LAND moved 20 mock USDC into the pool, taking its reserve from 900 to 920. Selling those 20 LAND at the Year 5 price of 5 mock USDC each pays 100 mock USDC out of that reserve, so the pool falls from 920 to 820 USDC while its LAND balance returns from 80 to 100.
+
 ## Deliverables
 
 - The **pull request URL** for your completed work.
