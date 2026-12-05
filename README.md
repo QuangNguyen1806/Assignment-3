@@ -27,9 +27,9 @@ Fill these in from `npm run deploy:sepolia`. The script prints the pool address 
 
 | Contract | Address | Etherscan |
 | --- | --- | --- |
-| Mock USDC | | https://sepolia.etherscan.io/address/ |
-| LAND | | https://sepolia.etherscan.io/address/ |
-| LandPool | | https://sepolia.etherscan.io/address/ |
+| Mock USDC | `0x2102353c5973c37FEbA756bE916fe48371Fa746d` | https://sepolia.etherscan.io/address/0x2102353c5973c37FEbA756bE916fe48371Fa746d |
+| LAND | `0xb7597CC6f24B44ddf1f0Eb764c0E0d6c3967534E` | https://sepolia.etherscan.io/address/0xb7597CC6f24B44ddf1f0Eb764c0E0d6c3967534E |
+| LandPool | `0x97E075F5dB79E83C8144d5b2b5e0E0Cd809cd780` | https://sepolia.etherscan.io/address/0x97E075F5dB79E83C8144d5b2b5e0E0Cd809cd780 |
 
 ### Demonstration transactions
 
