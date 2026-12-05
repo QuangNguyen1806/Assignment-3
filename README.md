@@ -9,7 +9,7 @@ Read the **assignment instructions PDF** for the full requirements, setup detail
 1. Fork this repository, clone your fork, and create a branch for your submission.
 2. Install the dependencies and configure your Alchemy Sepolia endpoint and test-wallet credentials in `.env`.
 3. Complete the smart contract TODOs and the pending tests, then compile and run the tests.
-4. Deploy the contracts to Sepolia. Add the printed pool address to `.env` as `VITE_POOL_ADDRESS`.
+4. Deploy the contracts to Sepolia (`npm run finish:pre-recording` after `.env` has Alchemy + gas — see `PRE_RECORDING.md`). Add the printed pool address to `.env` as `VITE_POOL_ADDRESS`.
 5. Start the provided frontend, connect your deployment wallet, and complete the demonstration described in the assignment PDF.
 6. Push your completed work to your fork and open a pull request to the original repository.
 
@@ -19,7 +19,7 @@ Use a dedicated test wallet funded with Sepolia ETH for gas. Keep `.env` and you
 
 - Name: Quang Nguyen
 - NetID: qhn210
-- Demo video: not recorded yet. Deployment still needs an Alchemy Sepolia URL, a funded test wallet, and a MetaMask recording.
+- Demo video: pending (you record after deploy). Alchemy is configured in `.env`; fund the deployment wallet with Sepolia ETH, then run `npm run finish:pre-recording`.
 
 ### Sepolia contracts
 
